@@ -4,4 +4,4 @@
 ## Automatically create header of model from a TensorFlow Lite flatbuffer using the command:
 `xxd -i model.tflite > model.h` 
 
-* [Model training](https://github.com/ktdiedrich/kdeepmodel/tree/main/kdeepmodel/motion_imu)
+## [Model training](https://github.com/ktdiedrich/kdeepmodel/tree/main/kdeepmodel/motion_imu)
